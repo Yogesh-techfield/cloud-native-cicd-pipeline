@@ -1,0 +1,28 @@
+{
+  "name": "cloud-native-cicd-pipeline",
+  "version": "1.0.0",
+  "description": "Automated CI/CD pipeline demo using Node.js, Docker, Jenkins, and Kubernetes.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test",
+    "lint": "node --check src/index.js && node --check src/server.js && node --check test/app.test.js"
+  },
+  "keywords": [
+    "devops",
+    "cicd",
+    "docker",
+    "jenkins",
+    "kubernetes",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
+

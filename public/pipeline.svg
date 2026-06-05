@@ -1,0 +1,32 @@
+<svg width="920" height="280" viewBox="0 0 920 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">CI/CD pipeline flow</title>
+  <desc id="desc">GitHub, Jenkins, Docker and Kubernetes deployment stages.</desc>
+  <rect width="920" height="280" rx="18" fill="#F7FAFC"/>
+  <rect x="42" y="70" width="150" height="110" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="258" y="70" width="150" height="110" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="474" y="70" width="150" height="110" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="690" y="70" width="150" height="110" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <circle cx="117" cy="106" r="22" fill="#0F766E"/>
+  <circle cx="333" cy="106" r="22" fill="#2563EB"/>
+  <circle cx="549" cy="106" r="22" fill="#EA580C"/>
+  <circle cx="765" cy="106" r="22" fill="#7C3AED"/>
+  <path d="M199 125H247" stroke="#64748B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M415 125H463" stroke="#64748B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M631 125H679" stroke="#64748B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M241 117L251 125L241 133" stroke="#64748B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M457 117L467 125L457 133" stroke="#64748B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M673 117L683 125L673 133" stroke="#64748B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="117" y="111" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">GH</text>
+  <text x="333" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">J</text>
+  <text x="549" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">D</text>
+  <text x="765" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">K8s</text>
+  <text x="117" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A">GitHub</text>
+  <text x="333" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Jenkins</text>
+  <text x="549" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Docker</text>
+  <text x="765" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Kubernetes</text>
+  <text x="117" y="169" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#475569">source push</text>
+  <text x="333" y="169" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#475569">build and test</text>
+  <text x="549" y="169" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#475569">image package</text>
+  <text x="765" y="169" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#475569">deploy and scale</text>
+</svg>
+
